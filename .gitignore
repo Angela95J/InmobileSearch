@@ -1,0 +1,340 @@
+# ============================================================================
+# GITIGNORE - Smart Contract Rentals Platform
+# ============================================================================
+# Este archivo evita que archivos sensibles y temporales se suban a GitHub
+# Incluye configuraciones para: Laravel, Flutter, Python/ML, n8n, Blockchain
+
+# ============================================================================
+# ARCHIVOS SENSIBLES (NUNCA SUBIR A GITHUB)
+# ============================================================================
+# Variables de entorno con credenciales
+.env
+.env.*
+!.env.example
+
+# Claves privadas blockchain
+*.pem
+*.key
+*.keystore
+*.jks
+private-keys/
+wallet-keys/
+
+# Tokens y secretos de API
+*secret*
+*token*
+*apikey*
+!**/*example*
+!**/templates/*
+
+# Archivos de configuración con credenciales
+config/secrets.php
+config/credentials.php
+ngrok-authtoken.txt
+
+# ============================================================================
+# LARAVEL (Backend)
+# ============================================================================
+backend_smartcontract-main/.env
+backend_smartcontract-main/vendor/
+backend_smartcontract-main/node_modules/
+backend_smartcontract-main/public/hot
+backend_smartcontract-main/public/storage
+backend_smartcontract-main/storage/*.key
+backend_smartcontract-main/storage/logs/*
+!backend_smartcontract-main/storage/logs/.gitkeep
+backend_smartcontract-main/storage/framework/cache/*
+!backend_smartcontract-main/storage/framework/cache/.gitkeep
+backend_smartcontract-main/storage/framework/sessions/*
+!backend_smartcontract-main/storage/framework/sessions/.gitkeep
+backend_smartcontract-main/storage/framework/views/*
+!backend_smartcontract-main/storage/framework/views/.gitkeep
+backend_smartcontract-main/bootstrap/cache/*
+!backend_smartcontract-main/bootstrap/cache/.gitkeep
+backend_smartcontract-main/.phpunit.result.cache
+backend_smartcontract-main/Homestead.json
+backend_smartcontract-main/Homestead.yaml
+backend_smartcontract-main/npm-debug.log
+backend_smartcontract-main/yarn-error.log
+backend_smartcontract-main/.phpunit.cache
+backend_smartcontract-main/.DS_Store
+backend_smartcontract-main/database/database.sqlite
+backend_smartcontract-main/auth.json
+
+# IDE - Laravel
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Composer
+composer.phar
+
+# ============================================================================
+# FLUTTER (Mobile App)
+# ============================================================================
+contract_smart-main/.dart_tool/
+contract_smart-main/.flutter-plugins
+contract_smart-main/.flutter-plugins-dependencies
+contract_smart-main/.packages
+contract_smart-main/.pub-cache/
+contract_smart-main/.pub/
+contract_smart-main/build/
+contract_smart-main/flutter_*.png
+contract_smart-main/linked_*.ds
+contract_smart-main/unlinked.ds
+contract_smart-main/unlinked_spec.ds
+
+# Flutter/Dart environment
+contract_smart-main/.env
+contract_smart-main/.env.local
+contract_smart-main/.env.*.local
+
+# Android
+contract_smart-main/android/app/debug/
+contract_smart-main/android/app/profile/
+contract_smart-main/android/app/release/
+contract_smart-main/android/.gradle/
+contract_smart-main/android/captures/
+contract_smart-main/android/gradlew
+contract_smart-main/android/gradlew.bat
+contract_smart-main/android/local.properties
+contract_smart-main/android/**/GeneratedPluginRegistrant.java
+contract_smart-main/android/key.properties
+contract_smart-main/android/app/google-services.json
+
+# iOS
+contract_smart-main/ios/Flutter/Flutter.framework
+contract_smart-main/ios/Flutter/Flutter.podspec
+contract_smart-main/ios/.symlinks/
+contract_smart-main/ios/**/GeneratedPluginRegistrant.*
+contract_smart-main/ios/Runner/GoogleService-Info.plist
+contract_smart-main/ios/Pods/
+contract_smart-main/ios/Podfile.lock
+contract_smart-main/ios/.generated/
+contract_smart-main/ios/Flutter/Generated.xcconfig
+contract_smart-main/ios/Flutter/flutter_export_environment.sh
+
+# Coverage
+contract_smart-main/coverage/
+
+# Exceptions to above rules
+!contract_smart-main/ios/.gitkeep
+!contract_smart-main/.vscode/launch.json
+!contract_smart-main/.vscode/extensions.json
+
+# ============================================================================
+# PYTHON / ML SERVICE (Machine Learning)
+# ============================================================================
+ml-reportes-service/__pycache__/
+ml-reportes-service/*.py[cod]
+ml-reportes-service/*$py.class
+ml-reportes-service/.Python
+ml-reportes-service/venv/
+ml-reportes-service/env/
+ml-reportes-service/ENV/
+ml-reportes-service/.venv
+ml-reportes-service/pip-log.txt
+ml-reportes-service/pip-delete-this-directory.txt
+ml-reportes-service/.pytest_cache/
+ml-reportes-service/.coverage
+ml-reportes-service/htmlcov/
+ml-reportes-service/dist/
+ml-reportes-service/build/
+ml-reportes-service/*.egg-info/
+
+# Jupyter Notebooks
+ml-reportes-service/.ipynb_checkpoints
+ml-reportes-service/*.ipynb
+
+# ML Models (pueden ser muy pesados)
+ml-reportes-service/models/*.pkl
+ml-reportes-service/models/*.h5
+ml-reportes-service/models/*.pb
+ml-reportes-service/data/raw/*
+ml-reportes-service/data/processed/*
+!ml-reportes-service/models/.gitkeep
+!ml-reportes-service/data/.gitkeep
+
+# ============================================================================
+# N8N WORKFLOWS
+# ============================================================================
+# Archivos temporales de n8n
+n8n-workflows/.n8n/
+n8n-workflows/database.sqlite
+n8n-workflows/.n8nrc
+
+# Ignorar workflows JSON que pueden contener API keys
+n8n-workflows/*.json
+
+# Mantener solo los archivos de documentación
+!n8n-workflows/*.md
+!n8n-workflows/README.md
+
+# ============================================================================
+# BLOCKCHAIN (Truffle/Ganache)
+# ============================================================================
+# No ignorar los contratos Solidity, pero sí los archivos compilados
+blockchain-deployment/build/
+blockchain-deployment/node_modules/
+blockchain-deployment/.secret
+blockchain-deployment/.infura-key
+blockchain-deployment/.env
+
+# ============================================================================
+# NODE.JS (General)
+# ============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# ============================================================================
+# SISTEMA OPERATIVO
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# EDITORES E IDEs
+# ============================================================================
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains (PhpStorm, IntelliJ, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# ============================================================================
+# ARCHIVOS TEMPORALES Y LOGS
+# ============================================================================
+*.log
+logs/
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# ============================================================================
+# ARCHIVOS COMPRIMIDOS Y BACKUP
+# ============================================================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.bak
+*.backup
+*.old
+
+# Excepciones: mantener archivos de documentación comprimidos
+!docs/*.zip
+!docs/*.tar.gz
+
+# ============================================================================
+# ARCHIVOS GRANDES (GitHub tiene límite de 100MB)
+# ============================================================================
+# Videos de demostración
+*.mp4
+*.avi
+*.mov
+*.wmv
+
+# Imágenes muy grandes
+*.psd
+*.ai
+
+# Bases de datos grandes
+*.sql
+*.dump
+
+# ============================================================================
+# TESTING
+# ============================================================================
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# ============================================================================
+# NGROK
+# ============================================================================
+ngrok
+ngrok.exe
+ngrok.log
+
+# ============================================================================
+# CERTIFICADOS SSL (No subir certificados reales)
+# ============================================================================
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# Excepciones: certificados de desarrollo/testing
+!certs/test/*.crt
+!certs/dev/*.crt
+
+# ============================================================================
+# IMÁGENES SUBIDAS POR USUARIOS (Para producción)
+# ============================================================================
+# Comentado porque en desarrollo queremos las imágenes
+# Descomentar si el storage es muy grande
+# backend_smartcontract-main/storage/app/public/inmuebles/*
+# backend_smartcontract-main/storage/app/public/usuarios/*
+
+# ============================================================================
+# README Y DOCUMENTACIÓN
+# ============================================================================
+# Mantener todos los archivos .md (documentación)
+!*.md
+!README.md
+!LICENSE
+!CONTRIBUTING.md
+!CHANGELOG.md

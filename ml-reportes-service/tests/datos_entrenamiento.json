@@ -1,0 +1,130 @@
+{
+  "historico": [
+    {
+      "fecha": "2024-01-01",
+      "ingresos": 3198.93,
+      "num_propiedades": 10,
+      "num_ocupadas": 6,
+      "contratos_activos": 6
+    },
+    {
+      "fecha": "2024-01-31",
+      "ingresos": 3936.42,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2024-03-01",
+      "ingresos": 3858.49,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2024-03-31",
+      "ingresos": 4716.66,
+      "num_propiedades": 10,
+      "num_ocupadas": 8,
+      "contratos_activos": 8
+    },
+    {
+      "fecha": "2024-04-30",
+      "ingresos": 3816.53,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2024-05-30",
+      "ingresos": 3550.42,
+      "num_propiedades": 10,
+      "num_ocupadas": 6,
+      "contratos_activos": 6
+    },
+    {
+      "fecha": "2024-06-29",
+      "ingresos": 5502.98,
+      "num_propiedades": 10,
+      "num_ocupadas": 9,
+      "contratos_activos": 9
+    },
+    {
+      "fecha": "2024-07-29",
+      "ingresos": 4512.16,
+      "num_propiedades": 10,
+      "num_ocupadas": 8,
+      "contratos_activos": 8
+    },
+    {
+      "fecha": "2024-08-28",
+      "ingresos": 4641.22,
+      "num_propiedades": 10,
+      "num_ocupadas": 8,
+      "contratos_activos": 8
+    },
+    {
+      "fecha": "2024-09-27",
+      "ingresos": 3897.43,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2024-10-27",
+      "ingresos": 5384.39,
+      "num_propiedades": 10,
+      "num_ocupadas": 8,
+      "contratos_activos": 8
+    },
+    {
+      "fecha": "2024-11-26",
+      "ingresos": 4327.7,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2024-12-26",
+      "ingresos": 4899.24,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2025-01-25",
+      "ingresos": 4767.83,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2025-02-24",
+      "ingresos": 5806.43,
+      "num_propiedades": 10,
+      "num_ocupadas": 8,
+      "contratos_activos": 8
+    },
+    {
+      "fecha": "2025-03-26",
+      "ingresos": 4934.25,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2025-04-25",
+      "ingresos": 5200.14,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    },
+    {
+      "fecha": "2025-05-25",
+      "ingresos": 4551.26,
+      "num_propiedades": 10,
+      "num_ocupadas": 7,
+      "contratos_activos": 7
+    }
+  ]
+}

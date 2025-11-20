@@ -1,0 +1,37 @@
+# Configuracion de ngrok para n8n
+# Este archivo permite configurar multiples tuneles y opciones avanzadas
+
+version: "2"
+
+# Tuneles configurados
+tunnels:
+  n8n:
+    proto: http
+    addr: 5678
+    # Dominio personalizado (opcional, solo con plan de pago)
+    # hostname: tu-dominio.ngrok.io
+
+    # Metadata para identificar el tunel
+    metadata: "n8n Workflow Automation"
+
+    # Opciones de inspeccion
+    inspect: true
+
+    # Configuracion de request headers
+    request_header:
+      add:
+        - "X-Forwarded-Proto: https"
+
+    # Configuracion basica de logs
+    log_level: info
+    log_format: json
+
+# Configuracion de la region (opcional)
+# Opciones: us, eu, ap, au, sa, jp, in
+# region: us
+
+# Configuracion del Web UI de ngrok
+web_addr: localhost:4040
+
+# Log file (opcional)
+# log: /path/to/ngrok.log

@@ -1,0 +1,112 @@
+# ============================================================================
+# .gitattributes - Smart Contract Rentals Platform
+# ============================================================================
+# Define atributos de archivos para normalización en Git
+# Asegura finales de línea consistentes entre diferentes sistemas operativos
+
+# ============================================================================
+# AUTO DETECT
+# ============================================================================
+* text=auto
+
+# ============================================================================
+# ARCHIVOS DE CÓDIGO FUENTE
+# ============================================================================
+*.php text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.vue text eol=lf
+*.dart text eol=lf
+*.py text eol=lf
+*.sol text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.sass text eol=lf
+*.sql text eol=lf
+
+# ============================================================================
+# DOCUMENTACIÓN
+# ============================================================================
+*.md text eol=lf
+*.txt text eol=lf
+*.rst text eol=lf
+*.adoc text eol=lf
+LICENSE text eol=lf
+README text eol=lf
+
+# ============================================================================
+# CONFIGURACIÓN
+# ============================================================================
+*.conf text eol=lf
+*.config text eol=lf
+*.env text eol=lf
+*.env.* text eol=lf
+.env.example text eol=lf
+.editorconfig text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# ============================================================================
+# SCRIPTS
+# ============================================================================
+*.sh text eol=lf
+*.bash text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# ============================================================================
+# ARCHIVOS BINARIOS
+# ============================================================================
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.mov binary
+*.mp4 binary
+*.mp3 binary
+*.flv binary
+*.fla binary
+*.swf binary
+*.gz binary
+*.zip binary
+*.7z binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.eot binary
+*.pdf binary
+
+# ============================================================================
+# FLUTTER
+# ============================================================================
+*.arb text eol=lf
+*.g.dart linguist-generated=true
+*.freezed.dart linguist-generated=true
+
+# ============================================================================
+# LARAVEL
+# ============================================================================
+artisan text eol=lf
+composer.lock -diff
+
+# ============================================================================
+# SOLIDITY SMART CONTRACTS
+# ============================================================================
+*.sol linguist-language=Solidity
+
+# ============================================================================
+# EXCLUIR DE EXPORT
+# ============================================================================
+.gitattributes export-ignore
+.gitignore export-ignore
+.github export-ignore
+tests/ export-ignore
+phpunit.xml export-ignore
+.php-cs-fixer.php export-ignore
